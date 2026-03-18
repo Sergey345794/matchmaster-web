@@ -85,6 +85,104 @@ footer {
     font-size: 14px;
     opacity: 0.7;
 }
+
+.beta-actions {
+    margin-top: 30px;
+}
+
+.beta-form-wrapper {
+    max-width: 520px;
+    margin: 25px auto 0;
+    background: #1a1a25;
+    padding: 25px;
+    border-radius: 20px;
+    display: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.beta-form-wrapper.active {
+    display: block;
+}
+
+.beta-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.beta-form input {
+    width: 100%;
+    padding: 14px 16px;
+    border-radius: 12px;
+    border: 1px solid #33354a;
+    background: #0f0f14;
+    color: white;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.beta-form input::placeholder {
+    color: rgba(255,255,255,0.5);
+}
+
+.beta-form-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.cancel-btn {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255,255,255,0.25);
+}
+
+.cancel-btn:hover {
+    transform: scale(1.05);
+}
+
+.success-message {
+    display: none;
+    max-width: 520px;
+    margin: 25px auto 0;
+    padding: 28px 24px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(255,75,110,0.15), rgba(106,17,203,0.18));
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+.success-message.active {
+    display: block;
+}
+
+.success-message h3 {
+    margin-top: 0;
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.success-message p {
+    margin-bottom: 0;
+    font-size: 17px;
+    opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+    h1 {
+        font-size: 34px;
+    }
+
+    iframe {
+        height: 240px;
+    }
+
+    .feature-box {
+        width: 100%;
+        max-width: 320px;
+    }
+}
 </style>
 </head>
 
@@ -106,7 +204,6 @@ Users don’t know how matches are calculated, can’t adjust what matters most 
 <p>
 <strong>The result:</strong> Endless swiping. Low-quality matches. Emotional fatigue. A futile waste of many resources.
 </p>
-
 
     <button onclick="scrollToVideo()">Watch Demo</button>
     <button onclick="location.href='mailto:matchmasteralexk@gmail.com'">Contact Founder</button>
@@ -161,58 +258,89 @@ The platform shifts from swipe-based discovery to structured compatibility match
             <p>Algorithm-driven compatibility scoring for deeper connections.</p>
         </div>
         <div class="feature-box">
-    <h3>Radical Honesty</h3>
-    <p>High level of transparency, including important and intimate dimensions such as religion, socioeconomic status, lifestyle and long-term intentions.</p>
-</div>
+            <h3>Radical Honesty</h3>
+            <p>High level of transparency, including important and intimate dimensions such as religion, socioeconomic status, lifestyle and long-term intentions.</p>
+        </div>
 
-<div class="feature-box">
-    <h3>Deep Compatibility Drill-Down</h3>
-    <p>High-resolution compatibility system with detailed filtering and structured matching dimensions for maximum alignment.</p>
-</div>
+        <div class="feature-box">
+            <h3>Deep Compatibility Drill-Down</h3>
+            <p>High-resolution compatibility system with detailed filtering and structured matching dimensions for maximum alignment.</p>
+        </div>
 
-<div class="feature-box">
-    <h3>User-Controlled Matching</h3>
-    <p>Users define their own profile and precisely describe their desired partner — full control over their personal matching logic.</p>
-</div>
+        <div class="feature-box">
+            <h3>User-Controlled Matching</h3>
+            <p>Users define their own profile and precisely describe their desired partner — full control over their personal matching logic.</p>
+        </div>
 
-<div class="feature-box">
-    <h3>Weighted Matching System</h3>
-    <p>Fine-tune compatibility by assigning importance levels to each matching dimension.</p>
-</div>
+        <div class="feature-box">
+            <h3>Weighted Matching System</h3>
+            <p>Fine-tune compatibility by assigning importance levels to each matching dimension.</p>
+        </div>
 
-<div class="feature-box">
-    <h3>Multiple “Hats” Mode</h3>
-    <p>Switch between different relationship intents — family-oriented, romantic, casual — and adjust matching logic accordingly.</p>
-</div>
+        <div class="feature-box">
+            <h3>Multiple “Hats” Mode</h3>
+            <p>Switch between different relationship intents — family-oriented, romantic, casual — and adjust matching logic accordingly.</p>
+        </div>
 
-<div class="feature-box">
-    <h3>Anonymous Community Ratings</h3>
-    <p>Optional anonymous feedback layer that increases trust and behavioral accountability.</p>
-</div>
+        <div class="feature-box">
+            <h3>Anonymous Community Ratings</h3>
+            <p>Optional anonymous feedback layer that increases trust and behavioral accountability.</p>
+        </div>
 
-<div class="feature-box">
-    <h3>Free, Not Freemium</h3>
-    <p>Core matching functionality remains fully accessible — no artificial paywalls blocking compatibility.</p>
-</div>
+        <div class="feature-box">
+            <h3>Free, Not Freemium</h3>
+            <p>Core matching functionality remains fully accessible — no artificial paywalls blocking compatibility.</p>
+        </div>
 
-<div class="feature-box">
-    <h3>No AI Hype</h3> 
-    <p>real people, real data, real matches.</p>
-</div>
-
+        <div class="feature-box">
+            <h3>No AI Hype</h3> 
+            <p>real people, real data, real matches.</p>
+        </div>
     </div>
 </section>
 
 <section class="section" id="video">
     <h2>📽 Product Demo</h2>
     <div class="video-container">
-<iframe src="https://www.youtube.com/embed/qiO2jZEp00c"
-        title="MatchMaster demo"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-</iframe>
+        <iframe src="https://www.youtube.com/embed/qiO2jZEp00c"
+            title="MatchMaster demo"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+        </iframe>
     </div>
+
+    <div class="beta-actions">
+        <button type="button" id="betaOpenBtn" onclick="openBetaForm()">Participate in Beta Testing</button>
+    </div>
+
+    <div class="beta-form-wrapper" id="betaFormWrapper">
+        <form class="beta-form"
+              action="https://formsubmit.co/matchmastersergey@gmail.com"
+              method="POST"
+              target="hidden_iframe"
+              onsubmit="handleBetaSubmit()">
+
+            <input type="text" name="Full Name" placeholder="Full Name" required>
+            <input type="email" name="Gmail" placeholder="Gmail" required>
+
+            <input type="hidden" name="_subject" value="New MatchMaster Beta Tester">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+
+            <div class="beta-form-buttons">
+                <button type="submit">Submit</button>
+                <button type="button" class="cancel-btn" onclick="closeBetaForm()">Cancel</button>
+            </div>
+        </form>
+    </div>
+
+    <div class="success-message" id="successMessage">
+        <h3>Thank you for joining the beta</h3>
+        <p>We received your details and will contact you soon.</p>
+    </div>
+
+    <iframe name="hidden_iframe" style="display:none;"></iframe>
 </section>
 
 <section class="section">
@@ -230,6 +358,23 @@ The platform shifts from swipe-based discovery to structured compatibility match
 <script>
 function scrollToVideo() {
     document.getElementById("video").scrollIntoView({ behavior: "smooth" });
+}
+
+function openBetaForm() {
+    document.getElementById("betaFormWrapper").classList.add("active");
+    document.getElementById("successMessage").classList.remove("active");
+}
+
+function closeBetaForm() {
+    document.getElementById("betaFormWrapper").classList.remove("active");
+}
+
+function handleBetaSubmit() {
+    setTimeout(function () {
+        document.getElementById("betaFormWrapper").classList.remove("active");
+        document.getElementById("successMessage").classList.add("active");
+        document.getElementById("betaOpenBtn").style.display = "none";
+    }, 600);
 }
 </script>
 
