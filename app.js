@@ -20,9 +20,9 @@ const copy = {
   s1:'Set your limits',p1:'Choose an age range and a search radius. A strict age filter skips people outside your range and those who only confirmed they are 18+. A hidden but known age still counts.',
   s2:'Decide what matters',p2:'Love live music but happy to travel? Give hobbies more weight than distance. If your routine changes, adjust the balance and search again.',
   s3:'Look beyond the score',p3:'Open a profile to compare each category. Tap a shared interest or a difference for the full explanation. You decide if it’s worth a conversation.',
-  see:'See Match Master in action',youtube:'Watch on YouTube',adult:'18+ only',invite:'Want to try Match Master? Open a draft and send it to our CEO to request a beta invitation.',
+  see:'See Match Master in action',youtube:'Watch on YouTube',adult:'18+ only',invite:'Want to try Match Master? Open a draft and send it to our CTO to request a beta invitation.',
   confirm:'I’m 18 or older',send:'Open email draft',mail:'Hi! I’m 18 or older and would like to join the Match Master beta.',
-  facebook:'Meet the community, follow beta announcements and share your ideas for Match Master.',group:'Join the Facebook group',contact:'Contact the CEO'
+  facebook:'Meet the community, follow beta announcements and share your ideas for Match Master.',group:'Join the Facebook group',contact:'Contact the CTO'
  },
  ru: {
   beta:'Бета',try:'Попробовать',category:'Категория',
@@ -45,9 +45,9 @@ const copy = {
   s1:'Задайте границы',p1:'Выберите возраст и радиус поиска. Строгий фильтр по возрасту исключит людей вне диапазона и тех, кто указал только «18+». Скрытый возраст учитывается, если он известен системе.',
   s2:'Расставьте приоритеты',p2:'Готовы ездить в другой город ради человека, который тоже обожает концерты? Дайте увлечениям больше веса, чем расстоянию. Настройки можно менять перед каждым поиском.',
   s3:'Узнайте, в чём вы близки',p3:'Откройте анкету и сравните оценки по категориям. Нажмите на совпадение или различие, чтобы прочитать объяснение целиком. А дальше вам решать, стоит ли начать разговор.',
-  see:'Посмотрите Match Master в действии',youtube:'Смотреть на YouTube',adult:'Только для взрослых · 18+',invite:'Хотите попробовать Match Master? Откройте черновик письма и отправьте его нашему CEO, чтобы запросить приглашение на бета-тест.',
+  see:'Посмотрите Match Master в действии',youtube:'Смотреть на YouTube',adult:'Только для взрослых · 18+',invite:'Хотите попробовать Match Master? Откройте черновик письма и отправьте его нашему CTO, чтобы запросить приглашение на бета-тест.',
   confirm:'Мне исполнилось 18 лет',send:'Открыть черновик письма',mail:'Здравствуйте! Мне уже есть 18 лет. Хочу принять участие в бета-тестировании Match Master.',
-  facebook:'Знакомьтесь с участниками, следите за новостями беты и делитесь идеями для Match Master.',group:'Вступить в группу Facebook',contact:'Написать CEO'
+  facebook:'Знакомьтесь с участниками, следите за новостями беты и делитесь идеями для Match Master.',group:'Вступить в группу Facebook',contact:'Написать CTO'
  },
  he: {
   beta:'בטא',try:'נסו בעצמכם',category:'תחום',
@@ -70,9 +70,9 @@ const copy = {
   s1:'קובעים גבולות',p1:'בחרו טווח גילאים ומרחק מרבי. סינון גיל קפדני מסתיר פרופילים מחוץ לטווח וגם כאלה שסימנו רק ״18 ומעלה״. גיל מוסתר עדיין נלקח בחשבון אם הוא ידוע למערכת.',
   s2:'בוחרים מה חשוב',p2:'מוכנים לנסוע לעיר אחרת בשביל מישהו שאוהב הופעות כמוכם? תנו לתחביבים משקל גדול יותר מלמרחק. אפשר לשנות את ההעדפות לפני כל חיפוש.',
   s3:'מבינים את ההתאמה',p3:'פתחו פרופיל והשוו את הציונים בכל תחום. לחצו על נקודת דמיון או שוני כדי לקרוא את ההסבר המלא. מכאן אתם מחליטים אם לפתוח בשיחה.',
-  see:'כך נראית Match Master בפעולה',youtube:'צפייה ביוטיוב',adult:'לבני 18 ומעלה בלבד',invite:'רוצים לנסות את Match Master? פתחו את טיוטת המייל ושלחו אותה למנכ״ל שלנו כדי לבקש הזמנה לבטא.',
+  see:'כך נראית Match Master בפעולה',youtube:'צפייה ביוטיוב',adult:'לבני 18 ומעלה בלבד',invite:'רוצים לנסות את Match Master? פתחו את טיוטת המייל ושלחו אותה ל־CTO שלנו כדי לבקש הזמנה לבטא.',
   confirm:'מלאו לי 18 שנים',send:'פתיחת טיוטת מייל',mail:'שלום! מלאו לי 18 שנים וברצוני להשתתף בבדיקות הבטא של Match Master.',
-  facebook:'הכירו את חברי הקהילה, עקבו אחרי עדכוני הבטא ושתפו רעיונות לשיפור Match Master.',group:'הצטרפות לקבוצת הפייסבוק',contact:'פנייה למנכ״ל'
+  facebook:'הכירו את חברי הקהילה, עקבו אחרי עדכוני הבטא ושתפו רעיונות לשיפור Match Master.',group:'הצטרפות לקבוצת הפייסבוק',contact:'פנייה ל־CTO'
  }
 }
 const $ = s => document.querySelector(s)
@@ -136,7 +136,7 @@ $('select').onchange = e => {
 }
 $('form').onsubmit = e => {
  e.preventDefault()
- location.href = 'mailto:matchmasteralexk@gmail.com?subject=Match%20Master%20Beta&body='+encodeURIComponent(copy[$('select').value].mail)
+ location.href = 'mailto:matchmastesergeyrai@gmail.com?subject=Match%20Master%20Beta&body='+encodeURIComponent(copy[$('select').value].mail)
 }
 const sliders = all('.panel input')
 const defaults = sliders.map(s=>Number(s.defaultValue))
