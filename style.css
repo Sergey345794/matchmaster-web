@@ -94,7 +94,7 @@ h1{font-size:clamp(62px,12vw,93px)}
 #community{border-top:1px solid #22132930;padding-top:18px}
 }
 @media(max-width:560px){
-header{height:72px}.brand{font-size:21px;gap:4px}.brand img{width:31px}
+header{height:72px}.brand{font-size:21px;gap:4px}.brand img{width:35px;height:35px}
 header .btn{display:none}.eyebrow{font-size:11px;letter-spacing:1.1px}
 h1{margin:20px 0}.intro p{font-size:17px}
 #timer{gap:0;justify-content:space-between;width:100%;margin-block:24px 29px}
