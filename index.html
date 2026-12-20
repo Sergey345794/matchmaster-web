@@ -1,382 +1,95 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MatchMaster – Intelligent Dating Platform</title>
-
-<style>
-body {
-    margin: 0;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    background: #0f0f14;
-    color: white;
-    text-align: center;
-}
-
-header {
-    padding: 80px 20px;
-    background: linear-gradient(135deg, #ff4b6e, #6a11cb);
-}
-
-h1 {
-    font-size: 48px;
-    margin-bottom: 20px;
-}
-
-p {
-    max-width: 800px;
-    margin: 0 auto 20px auto;
-    line-height: 1.6;
-    font-size: 18px;
-    opacity: 0.9;
-}
-
-button {
-    background: white;
-    color: #6a11cb;
-    padding: 14px 30px;
-    font-size: 16px;
-    border: none;
-    border-radius: 30px;
-    cursor: pointer;
-    margin: 10px;
-    transition: 0.3s;
-}
-
-button:hover {
-    transform: scale(1.05);
-}
-
-.section {
-    padding: 60px 20px;
-}
-
-.video-container {
-    max-width: 800px;
-    margin: 40px auto;
-}
-
-iframe {
-    width: 100%;
-    height: 450px;
-    border-radius: 15px;
-}
-
-.features {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 30px;
-    max-width: 1000px;
-    margin: 0 auto;
-}
-
-.feature-box {
-    background: #1a1a25;
-    padding: 30px;
-    border-radius: 20px;
-    width: 280px;
-}
-
-footer {
-    padding: 40px 20px;
-    background: #111;
-    font-size: 14px;
-    opacity: 0.7;
-}
-
-.beta-actions {
-    margin-top: 30px;
-}
-
-.beta-form-wrapper {
-    max-width: 520px;
-    margin: 25px auto 0;
-    background: #1a1a25;
-    padding: 25px;
-    border-radius: 20px;
-    display: none;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-}
-
-.beta-form-wrapper.active {
-    display: block;
-}
-
-.beta-form {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-}
-
-.beta-form input {
-    width: 100%;
-    padding: 14px 16px;
-    border-radius: 12px;
-    border: 1px solid #33354a;
-    background: #0f0f14;
-    color: white;
-    font-size: 16px;
-    box-sizing: border-box;
-}
-
-.beta-form input::placeholder {
-    color: rgba(255,255,255,0.5);
-}
-
-.beta-form-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 12px;
-    flex-wrap: wrap;
-}
-
-.cancel-btn {
-    background: transparent;
-    color: white;
-    border: 1px solid rgba(255,255,255,0.25);
-}
-
-.cancel-btn:hover {
-    transform: scale(1.05);
-}
-
-.success-message {
-    display: none;
-    max-width: 520px;
-    margin: 25px auto 0;
-    padding: 28px 24px;
-    border-radius: 20px;
-    background: linear-gradient(135deg, rgba(255,75,110,0.15), rgba(106,17,203,0.18));
-    border: 1px solid rgba(255,255,255,0.1);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.25);
-}
-
-.success-message.active {
-    display: block;
-}
-
-.success-message h3 {
-    margin-top: 0;
-    font-size: 28px;
-    margin-bottom: 12px;
-}
-
-.success-message p {
-    margin-bottom: 0;
-    font-size: 17px;
-    opacity: 0.95;
-}
-
-@media (max-width: 768px) {
-    h1 {
-        font-size: 34px;
-    }
-
-    iframe {
-        height: 240px;
-    }
-
-    .feature-box {
-        width: 100%;
-        max-width: 320px;
-    }
-}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Match Master — Dating on your terms</title>
+<meta name="description" content="Set your priorities, see why you match and join the Match Master dating beta on December 27, 2026. For adults 18+.">
+<meta name="theme-color" content="#fff8ef">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sergey345794.github.io/matchmaster-web/">
+<meta property="og:title" content="Match Master • Dating on your terms">
+<meta property="og:description" content="Count down to the beta on December 27, 2026. English · Русский · עברית · 18+">
+<meta property="og:image" content="https://sergey345794.github.io/matchmaster-web/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="heart.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
 </head>
-
 <body>
-
-<header>
-    <h1> MatchMaster – The First User-Controlled Matching Engine</h1>
-    <p>
-MatchMaster is not just another dating app. It is a fundamentally new approach to online matching for serious purposes. 
-While thousands of dating platforms rely on opaque, fixed algorithms designed to maximize engagement and swiping time, 
-MatchMaster introduces something revolutionary: a fully customizable matching engine controlled by the user.
-</p>
-
-<p>
-<strong>The problem:</strong> traditional dating platforms use hidden algorithms optimized for retention and monetization — not compatibility. 
-Users don’t know how matches are calculated, can’t adjust what matters most to them, and are trapped in a “one-size-fits-all” system.
-</p>
-
-<p>
-<strong>The result:</strong> Endless swiping. Low-quality matches. Emotional fatigue. A futile waste of many resources.
-</p>
-
-    <button onclick="scrollToVideo()">Watch Demo</button>
-    <button onclick="location.href='mailto:matchmasteralexk@gmail.com'">Contact Founder</button>
+<header class="wrap">
+<a class="brand" href="#top" dir="ltr"><img src="heart.svg" width="40" height="40" alt="">Match Master</a>
+<nav><a href="#how" data-t="how">How it works</a><a href="#demo" data-t="demo">Watch demo</a><a href="#community" data-t="community">Community</a></nav>
+<div class="tools">
+<label class="lang">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12H22"/></svg>
+<span id="code">EN</span><svg width="12" height="8" viewBox="0 0 12 8"><path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.8" fill="none"/></svg>
+<select aria-label="Language / Язык / שפה" dir="ltr"><option value="en">EN · English</option><option value="ru">RU · Русский</option><option value="he">HE · עברית</option></select>
+</label>
+<a class="btn dark" href="#join"><span data-t="join">Join the beta</span><span class="short" data-t="beta">Beta</span></a>
+</div>
 </header>
-
-<section class="section">
-    <h2>🚀 What Makes MatchMaster Different?</h2>
-    <p><p>
-<strong>The Innovation:</strong> MatchMaster introduces a new paradigm in online dating — a user-defined matching algorithm.
-Instead of relying on fixed, opaque systems, every user can configure how the matching engine prioritizes what truly matters to them.
-</p>
-
-<p>
-Users can adjust compatibility weight across dimensions such as values & lifestyle, relationship intent, education & background, personality traits, religious compatibility, socioeconomic alignment, physical preferences, and more.
-</p>
-
-<p>
-Instead of adapting to the algorithm, the algorithm adapts to the user. This level of algorithmic personalization does not exist in mainstream dating platforms.
-</p>
-
-<p>
-<strong>How It Works:</strong> MatchMaster runs on a weighted compatibility engine. Users assign priority levels to different compatibility dimensions. The system dynamically recalculates match scores using user-defined importance coefficients, mutual compatibility weighting, and intent-alignment logic.
-</p>
-
-<p>
-The platform shifts from swipe-based discovery to structured compatibility matching — delivering significantly stronger alignment for users seeking serious relationships.
-</p>
-
-<p>
-<strong>Market Opportunity:</strong> The global online dating market exceeds $9B annually and continues to grow. Yet major platforms compete primarily on engagement mechanics. MatchMaster competes on quality of connection, algorithm transparency, and user empowerment — targeting a premium segment of users seeking meaningful relationships.
-</p>
-
-<p>
-<strong>Vision:</strong> MatchMaster aims to redefine digital relationships by replacing addictive mechanics with intelligent matching, giving users full control over compatibility logic, and optimizing for relationship outcomes — not screen time.
-</p>
-
-<p>
-<strong>Why Now:</strong> Users are increasingly aware of algorithm manipulation across social platforms. A new generation demands transparency, customization, and authentic connections.
-</p>
-
-<p>
-<strong>Status:</strong> MVP completed. Closed Beta launched. Active compatibility engine implemented. Scalable backend architecture.
-</p>
-
-<p>
-<strong>In short:</strong> Tinder optimizes for time spent. MatchMaster optimizes for time well spent.
-</p>
-
-    <div class="features">
-        <div class="feature-box">
-            <h3>Smart Matching</h3>
-            <p>Algorithm-driven compatibility scoring for deeper connections.</p>
-        </div>
-        <div class="feature-box">
-            <h3>Radical Honesty</h3>
-            <p>High level of transparency, including important and intimate dimensions such as religion, socioeconomic status, lifestyle and long-term intentions.</p>
-        </div>
-
-        <div class="feature-box">
-            <h3>Deep Compatibility Drill-Down</h3>
-            <p>High-resolution compatibility system with detailed filtering and structured matching dimensions for maximum alignment.</p>
-        </div>
-
-        <div class="feature-box">
-            <h3>User-Controlled Matching</h3>
-            <p>Users define their own profile and precisely describe their desired partner — full control over their personal matching logic.</p>
-        </div>
-
-        <div class="feature-box">
-            <h3>Weighted Matching System</h3>
-            <p>Fine-tune compatibility by assigning importance levels to each matching dimension.</p>
-        </div>
-
-        <div class="feature-box">
-            <h3>Multiple “Hats” Mode</h3>
-            <p>Switch between different relationship intents — family-oriented, romantic, casual — and adjust matching logic accordingly.</p>
-        </div>
-
-        <div class="feature-box">
-            <h3>Anonymous Community Ratings</h3>
-            <p>Optional anonymous feedback layer that increases trust and behavioral accountability.</p>
-        </div>
-
-        <div class="feature-box">
-            <h3>Free, Not Freemium</h3>
-            <p>Core matching functionality remains fully accessible — no artificial paywalls blocking compatibility.</p>
-        </div>
-
-        <div class="feature-box">
-            <h3>No AI Hype</h3> 
-            <p>real people, real data, real matches.</p>
-        </div>
-    </div>
+<main id="top">
+<section class="hero wrap">
+<div class="intro">
+<div class="eyebrow"><i></i><span data-t="date">Beta launch · December 27, 2026</span></div>
+<h1><span data-t="line">Dating on</span> <em data-t="accent">your terms.</em></h1>
+<p data-t="sub">Choose what matters to you, from shared interests to life goals. See why you match before you say hello.</p>
+<div id="timer" role="timer" dir="ltr">
+<div><b>00</b><small data-t="days">Days</small></div><strong>:</strong>
+<div><b>00</b><small data-t="hours">Hours</small></div><strong>:</strong>
+<div><b>00</b><small data-t="minutes">Minutes</small></div><strong>:</strong>
+<div><b>00</b><small data-t="seconds">Seconds</small></div>
+</div>
+<p id="after" hidden data-t="after"></p>
+<div class="actions">
+<a class="btn red" href="#how"><span data-t="try">Try matching</span><span class="arrow">↓</span></a>
+<a class="watch" href="#demo"><span class="play"></span><span data-t="demo">Watch demo</span></a>
+</div>
+</div>
+<div class="art"><img src="sunset.svg" alt="" width="720" height="700" fetchpriority="high"></div>
 </section>
-
-<section class="section" id="video">
-    <h2>📽 Product Demo</h2>
-    <div class="video-container">
-        <iframe src="https://www.youtube.com/embed/qiO2jZEp00c"
-            title="MatchMaster demo"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen>
-        </iframe>
-    </div>
-
-    <div class="beta-actions">
-        <button type="button" id="betaOpenBtn" onclick="openBetaForm()">Participate in Beta Testing</button>
-    </div>
-
-    <div class="beta-form-wrapper" id="betaFormWrapper">
-        <form class="beta-form"
-              action="https://formsubmit.co/matchmastersergey@gmail.com"
-              method="POST"
-              target="hidden_iframe"
-              onsubmit="handleBetaSubmit()">
-
-            <input type="text" name="Full Name" placeholder="Full Name" required>
-            <input type="email" name="Gmail" placeholder="Gmail" required>
-
-            <input type="hidden" name="_subject" value="New MatchMaster Beta Tester">
-            <input type="hidden" name="_captcha" value="false">
-            <input type="hidden" name="_template" value="table">
-
-            <div class="beta-form-buttons">
-                <button type="submit">Submit</button>
-                <button type="button" class="cancel-btn" onclick="closeBetaForm()">Cancel</button>
-            </div>
-        </form>
-    </div>
-
-    <div class="success-message" id="successMessage">
-        <h3>Thank you for joining the beta</h3>
-        <p>We received your details and will contact you soon.</p>
-    </div>
-
-    <iframe name="hidden_iframe" style="display:none;"></iframe>
+<section id="how">
+<div class="wrap split">
+<div><div class="eyebrow" data-t="how">How it works</div><h2 data-t="priorities"></h2><p data-t="explain"></p><p class="note" data-t="example"></p></div>
+<div class="panel">
+<div class="score"><span data-t="score"></span><button id="reset" data-t="reset"></button></div>
+<label><span data-t="life"></span><output dir="ltr"></output><input type="range" min="0" max="100" value="30"></label>
+<label><span data-t="hobbies"></span><output dir="ltr"></output><input type="range" min="0" max="100" value="30"></label>
+<label><span data-t="location"></span><output dir="ltr"></output><input type="range" min="0" max="100" value="15"></label>
+<label><span data-t="basic"></span><output dir="ltr"></output><input type="range" min="0" max="100" value="15"></label>
+<label><span data-t="intimate"></span><output dir="ltr"></output><input type="range" min="0" max="100" value="10"></label>
+<div class="results" aria-live="polite"><div><span data-t="a"></span><b></b></div><div><span data-t="b"></span><b></b></div></div>
+<small data-t="sample"></small>
+<details><summary data-t="math"></summary><p data-t="formula"></p>
+<table><thead><tr><th data-t="category"></th><th data-t="a"></th><th data-t="b"></th></tr></thead>
+<tbody><tr><th data-t="life"></th><td></td><td></td></tr><tr><th data-t="hobbies"></th><td></td><td></td></tr><tr><th data-t="location"></th><td></td><td></td></tr><tr><th data-t="basic"></th><td></td><td></td></tr><tr><th data-t="intimate"></th><td></td><td></td></tr></tbody></table>
+</details>
+</div>
+</div>
+<div class="wrap steps"><article><b>01</b><h3 data-t="s1"></h3><p data-t="p1"></p></article><article><b>02</b><h3 data-t="s2"></h3><p data-t="p2"></p></article><article><b>03</b><h3 data-t="s3"></h3><p data-t="p3"></p></article></div>
 </section>
-
-<section class="section">
-    <h2>📊 Market Opportunity</h2>
-    <p>
-        The global online dating market exceeds $9B annually and continues growing.
-        MatchMaster focuses on quality-first relationships, not addictive mechanics.
-    </p>
+<section id="demo" class="wrap">
+<div class="eyebrow" data-t="demo"></div>
+<h2 data-t="see"></h2>
+<iframe title="Match Master" loading="lazy" src="https://www.youtube-nocookie.com/embed/qiO2jZEp00c" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+<a class="under" href="https://www.youtube.com/watch?v=qiO2jZEp00c" target="_blank" rel="noopener" data-t="youtube"></a>
 </section>
-
-<footer>
-    © 2026 MatchMaster 
-</footer>
-
-<script>
-function scrollToVideo() {
-    document.getElementById("video").scrollIntoView({ behavior: "smooth" });
-}
-
-function openBetaForm() {
-    document.getElementById("betaFormWrapper").classList.add("active");
-    document.getElementById("successMessage").classList.remove("active");
-}
-
-function closeBetaForm() {
-    document.getElementById("betaFormWrapper").classList.remove("active");
-}
-
-function handleBetaSubmit() {
-    setTimeout(function () {
-        document.getElementById("betaFormWrapper").classList.remove("active");
-        document.getElementById("successMessage").classList.add("active");
-        document.getElementById("betaOpenBtn").style.display = "none";
-    }, 600);
-}
-</script>
-
-</body>
-</html>
+<section id="join">
+<div class="wrap split">
+<div><div class="eyebrow" data-t="adult"></div><h2 data-t="join"></h2><p data-t="invite"></p>
+<form>
+<label><input required type="checkbox"><span data-t="confirm"></span></label>
+<button class="btn dark" data-t="send"></button>
+</form>
+<a class="under" href="mailto:matchmasteralexk@gmail.com" dir="ltr">matchmasteralexk@gmail.com</a>
+</div>
+<div id="community"><h2 data-t="community"></h2><p data-t="facebook"></p>
+<a class="btn dark" href="https://www.facebook.com/groups/1797540234812524" target="_blank" rel="noopener"><span data-t="group"></span><span class="arrow">↗</span></a>
+</div>
+</div>
+</section>
+</main>
+<footer class="wrap"><b dir="ltr">© 2026 Match Master · 18+</b><a href="mailto:matchmasteralexk@gmail.com" data-t="contact"></a></footer>
+</body></html>
